@@ -1,6 +1,6 @@
 {
   "timezone": "Eastern Time (ET)",
-  "updated": "2026-11-23",
+  "updated": "2026-12-06",
   "meetings": [
     {
       "day": "Sunday",
@@ -1956,14 +1956,16 @@
       "address": "",
       "mode": "Virtual",
       "format": "Literature Study",
-      "zoomId": "",
-      "passcode": "",
-      "joinUrl": "https://meet.hostpoint.ch/lsurn-bgeqk-vczjw",
-      "details": "Second Edition Basic Text study on Hostpoint Meet. Open the meeting link, enter a name or nickname, then select Join meeting. No password or account required. Anonymous participation is welcome; you do not need to use your full or legal name.",
+      "zoomId": "872 6843 7641",
+      "passcode": "1953",
+      "joinUrl": "https://us06web.zoom.us/j/87268437641?pwd=n573F6qbqxcD5dh0mtPaqvgvozvnbb.1",
+      "details": "Second Edition Basic Text study on Zoom. Uses the same Zoom meeting link, meeting ID, and password as Monday’s Grey Area Historical Literature Study.",
       "id": "grey-area-second-edition-sunday",
       "locationFilter": "Online",
-      "timezoneIana": "America/New_York"
+      "timezoneIana": "America/New_York",
+      "qr": "meetings/qr/meeting-017.png"
     }
   ],
   "timezoneIana": "America/New_York"
 }
+
