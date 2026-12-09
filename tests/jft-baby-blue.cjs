@@ -37,6 +37,7 @@ for (const reading of readings) {
   assert.equal(reading.babyBlueStatus, reference.status);
   assert.equal(reading.babyBluePrintedPageVerified, reference.printedPageVerified);
   assert.equal(reading.babyBluePdfPage, reference.matchEvidencePdfPage);
+  assert.equal(reading.babyBluePdfSide, reference.babyBluePdfSide);
   const card = context.renderReadingCard(reading);
   const referenceCopy = context.renderBabyBlueReference(reading);
   assert.ok(!/verified|verification|template|manual review|screen-reading copy/i.test(referenceCopy), reading.id);
@@ -54,11 +55,12 @@ for (const reading of readings) {
     assert.ok(reading.babyBluePrintedPageVerified, reading.id);
     assert.ok(reading.babyBlueLocation);
     assert.ok(Number.isInteger(reading.babyBluePdfPage));
-    assert.ok(reading.babyBluePdfPage >= 1 && reading.babyBluePdfPage <= 55);
+    assert.ok(reading.babyBluePdfPage >= 1 && reading.babyBluePdfPage <= 44);
     const url = passageUrl(card);
     assert.equal(url.searchParams.get("page"), String(reading.babyBluePdfPage));
-    assert.equal(url.searchParams.get("url"), "https://gbrna.onrender.com/literature/baby-blue-third-edition-revised-screen-reading.pdf");
+    assert.equal(url.searchParams.get("url"), "https://gbrna.onrender.com/literature/basic-text-third-edition-revised.pdf");
     assert.ok(!card.includes("awaiting verification"));
+    assert.ok(card.includes(`PDF spread ${reading.babyBluePdfPage}, ${reading.babyBluePdfSide} side`));
     if (reading.babyBluePage === null) {
       assert.equal(reading.id, "05-03");
       assert.ok(card.includes("unnumbered"));
@@ -78,14 +80,14 @@ for (const reading of readings) {
 
 const at = (id) => readings.find((entry) => entry.id === id);
 for (const [id, page, pdfPage, section] of [
-  ["10-06", 29, 22, "Step Eight"],
-  ["10-03", 78, 53, "More Will Be Revealed"],
-  ["05-17", 25, 20, "Step Six"],
-  ["07-15", 28, 22, "Step Eight"],
-  ["08-26", 31, 24, "Step Ten"],
-  ["09-17", 24, 19, "Step Five"],
-  ["09-18", 41, 30, "What Can I Do?"],
-  ["11-25", 34, 26, "Step Eleven"],
+  ["10-06", 29, 35, "Step Eight"],
+  ["10-03", 78, 5, "More Will Be Revealed"],
+  ["05-17", 25, 31, "Step Six"],
+  ["07-15", 28, 34, "Step Eight"],
+  ["08-26", 31, 37, "Step Ten"],
+  ["09-17", 24, 30, "Step Five"],
+  ["09-18", 41, 42, "What Can I Do?"],
+  ["11-25", 34, 40, "Step Eleven"],
 ]) {
   const reading = at(id);
   assert.equal(reading.babyBluePage, page, id);
@@ -101,7 +103,7 @@ assert.equal(at("05-01").babyBlueLocation, "");
 assert.ok(at("05-01").babyBlueNote.includes("personal-story section"));
 assert.equal(at("05-03").babyBlueLocation, "Gratitude Prayer - After Chapter Ten: More Will Be Revealed");
 assert.equal(at("05-03").babyBlueMatchType, "unnumbered-end-matter");
-assert.equal(at("05-03").babyBluePdfPage, 55);
+assert.equal(at("05-03").babyBluePdfPage, 3);
 assert.ok(context.renderReadingCard(at("05-03")).includes("at the end of the Baby Blue"));
 assert.ok(!context.renderReadingCard(at("05-03")).includes("front matter"));
 assert.equal(at("10-06").babyBlueQuote, "Projecting about actually making amends can be a major obstacle both in making the list and in becoming willing.");
@@ -126,4 +128,4 @@ assert.ok(!page.includes("data-jft-total"));
 const pageCopy = page.replace(/<style>[\s\S]*?<\/style>/g, "");
 assert.ok(!/verified|verification|template|manual review|screen-reading copy|uploaded/i.test(pageCopy));
 assert.ok(page.includes("For personal reflection,"));
-console.log("PASS: all 366 dates; 330 printed-page references; unnumbered prayer; ranges, Roman pages, Step locations, PDF navigation, and honest exceptions.");
+console.log("PASS: for-printing PDF navigation; all 366 dates; 330 printed-page references; unnumbered prayer; ranges, Roman pages, Step locations, PDF navigation, and honest exceptions.");
