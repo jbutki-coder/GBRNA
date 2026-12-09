@@ -1,0 +1,2657 @@
+{
+  "source": "/literature/basic-text-third-edition-revised.pdf",
+  "sourceSha256": "b397f20970fdd4706ba56a9ac237d809d286ae0abd6fcc8948bd14fe3a1ff15f",
+  "checkedOn": "2026-12-08",
+  "matchedReadings": 331,
+  "note": "Rechecked against rotated printing panels. Repeated Step, Tradition and JFT lists retain the existing section-specific book reference. No original JFT quotation was changed.",
+  "entries": [
+    {
+      "id": "01-01",
+      "bookPage": 43,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "right",
+      "previousScreenPdfPage": 32
+    },
+    {
+      "id": "01-02",
+      "bookPage": 33,
+      "bookPageEnd": 34,
+      "printingPdfSpread": 39,
+      "side": "right",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "01-03",
+      "bookPage": 35,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "right",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "01-04",
+      "bookPage": 68,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "left",
+      "previousScreenPdfPage": 47
+    },
+    {
+      "id": "01-05",
+      "bookPage": 77,
+      "bookPageEnd": null,
+      "printingPdfSpread": 6,
+      "side": "right",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "01-07",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "01-08",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "01-09",
+      "bookPage": 41,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "right",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "01-11",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "01-12",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "01-13",
+      "bookPage": 17,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "right",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "01-14",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "01-15",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "01-16",
+      "bookPage": 24,
+      "bookPageEnd": null,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "01-17",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "01-18",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "01-19",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "01-20",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "01-21",
+      "bookPage": 45,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "right",
+      "previousScreenPdfPage": 33
+    },
+    {
+      "id": "01-22",
+      "bookPage": 11,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "right",
+      "previousScreenPdfPage": 12
+    },
+    {
+      "id": "01-23",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "01-24",
+      "bookPage": 1,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "right",
+      "previousScreenPdfPage": 6
+    },
+    {
+      "id": "01-25",
+      "bookPage": 37,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "right",
+      "previousScreenPdfPage": 28
+    },
+    {
+      "id": "01-26",
+      "bookPage": 16,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "left",
+      "previousScreenPdfPage": 14
+    },
+    {
+      "id": "01-27",
+      "bookPage": 40,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "01-28",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "01-29",
+      "bookPage": 14,
+      "bookPageEnd": null,
+      "printingPdfSpread": 20,
+      "side": "left",
+      "previousScreenPdfPage": 13
+    },
+    {
+      "id": "01-30",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "01-31",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 51
+    },
+    {
+      "id": "02-01",
+      "bookPage": 17,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "right",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "02-02",
+      "bookPage": "xi",
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "left",
+      "previousScreenPdfPage": 4
+    },
+    {
+      "id": "02-03",
+      "bookPage": 5,
+      "bookPageEnd": null,
+      "printingPdfSpread": 11,
+      "side": "right",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "02-04",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "02-05",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "02-06",
+      "bookPage": 45,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "right",
+      "previousScreenPdfPage": 33
+    },
+    {
+      "id": "02-07",
+      "bookPage": 21,
+      "bookPageEnd": null,
+      "printingPdfSpread": 27,
+      "side": "right",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "02-10",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "02-11",
+      "bookPage": 4,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "left",
+      "previousScreenPdfPage": 8
+    },
+    {
+      "id": "02-12",
+      "bookPage": 4,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "left",
+      "previousScreenPdfPage": 8
+    },
+    {
+      "id": "02-13",
+      "bookPage": 43,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "right",
+      "previousScreenPdfPage": 32
+    },
+    {
+      "id": "02-14",
+      "bookPage": 19,
+      "bookPageEnd": null,
+      "printingPdfSpread": 25,
+      "side": "right",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "02-15",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "02-17",
+      "bookPage": 46,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "left",
+      "previousScreenPdfPage": 34
+    },
+    {
+      "id": "02-19",
+      "bookPage": 58,
+      "bookPageEnd": null,
+      "printingPdfSpread": 25,
+      "side": "left",
+      "previousScreenPdfPage": 41
+    },
+    {
+      "id": "02-20",
+      "bookPage": 9,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "right",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "02-21",
+      "bookPage": 59,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "right",
+      "previousScreenPdfPage": 41
+    },
+    {
+      "id": "02-22",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "02-23",
+      "bookPage": 54,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "left",
+      "previousScreenPdfPage": 39
+    },
+    {
+      "id": "02-24",
+      "bookPage": 10,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "left",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "02-25",
+      "bookPage": 24,
+      "bookPageEnd": null,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "02-26",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "02-27",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "02-28",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "02-29",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "03-01",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "03-02",
+      "bookPage": 10,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "left",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "03-03",
+      "bookPage": 59,
+      "bookPageEnd": 60,
+      "printingPdfSpread": 24,
+      "side": "right",
+      "previousScreenPdfPage": 41
+    },
+    {
+      "id": "03-05",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "03-07",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "03-08",
+      "bookPage": 75,
+      "bookPageEnd": null,
+      "printingPdfSpread": 8,
+      "side": "right",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "03-09",
+      "bookPage": 67,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "right",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "03-10",
+      "bookPage": 15,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "right",
+      "previousScreenPdfPage": 14
+    },
+    {
+      "id": "03-11",
+      "bookPage": 28,
+      "bookPageEnd": null,
+      "printingPdfSpread": 34,
+      "side": "left",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "03-12",
+      "bookPage": 57,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "right",
+      "previousScreenPdfPage": 40
+    },
+    {
+      "id": "03-14",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "03-15",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "03-16",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "03-17",
+      "bookPage": 63,
+      "bookPageEnd": null,
+      "printingPdfSpread": 20,
+      "side": "right",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "03-18",
+      "bookPage": 40,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "left",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "03-19",
+      "bookPage": 37,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "right",
+      "previousScreenPdfPage": 28
+    },
+    {
+      "id": "03-20",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "03-21",
+      "bookPage": 1,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "right",
+      "previousScreenPdfPage": 6
+    },
+    {
+      "id": "03-22",
+      "bookPage": 51,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "right",
+      "previousScreenPdfPage": 36
+    },
+    {
+      "id": "03-23",
+      "bookPage": 35,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "right",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "03-24",
+      "bookPage": 17,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "right",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "03-25",
+      "bookPage": 72,
+      "bookPageEnd": null,
+      "printingPdfSpread": 11,
+      "side": "left",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "03-27",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 10
+    },
+    {
+      "id": "03-28",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "03-29",
+      "bookPage": 35,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "right",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "03-30",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "03-31",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "04-01",
+      "bookPage": 4,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "left",
+      "previousScreenPdfPage": 8
+    },
+    {
+      "id": "04-02",
+      "bookPage": 54,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "left",
+      "previousScreenPdfPage": 38
+    },
+    {
+      "id": "04-03",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "04-04",
+      "bookPage": 76,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "left",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "04-06",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "04-07",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "04-08",
+      "bookPage": 68,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "left",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "04-10",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "04-11",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "04-12",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "04-13",
+      "bookPage": 10,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "left",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "04-14",
+      "bookPage": 25,
+      "bookPageEnd": null,
+      "printingPdfSpread": 31,
+      "side": "right",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "04-15",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "04-16",
+      "bookPage": 41,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "right",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "04-18",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "04-19",
+      "bookPage": 25,
+      "bookPageEnd": null,
+      "printingPdfSpread": 31,
+      "side": "right",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "04-21",
+      "bookPage": 16,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "left",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "04-22",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "04-23",
+      "bookPage": 19,
+      "bookPageEnd": null,
+      "printingPdfSpread": 25,
+      "side": "right",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "04-24",
+      "bookPage": 4,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "left",
+      "previousScreenPdfPage": 8
+    },
+    {
+      "id": "04-25",
+      "bookPage": 75,
+      "bookPageEnd": null,
+      "printingPdfSpread": 8,
+      "side": "right",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "04-27",
+      "bookPage": 21,
+      "bookPageEnd": null,
+      "printingPdfSpread": 27,
+      "side": "right",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "04-28",
+      "bookPage": 39,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "right",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "04-29",
+      "bookPage": 69,
+      "bookPageEnd": null,
+      "printingPdfSpread": 14,
+      "side": "right",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "04-30",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "05-02",
+      "bookPage": 14,
+      "bookPageEnd": null,
+      "printingPdfSpread": 20,
+      "side": "left",
+      "previousScreenPdfPage": 13
+    },
+    {
+      "id": "05-03",
+      "bookPage": null,
+      "bookPageEnd": null,
+      "printingPdfSpread": 3,
+      "side": "left",
+      "previousScreenPdfPage": 55
+    },
+    {
+      "id": "05-04",
+      "bookPage": 48,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "left",
+      "previousScreenPdfPage": 35
+    },
+    {
+      "id": "05-06",
+      "bookPage": 40,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "left",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "05-08",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "05-09",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "05-10",
+      "bookPage": 25,
+      "bookPageEnd": null,
+      "printingPdfSpread": 31,
+      "side": "right",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "05-11",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "05-12",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "05-13",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "05-14",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "05-15",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "05-16",
+      "bookPage": 35,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "right",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "05-17",
+      "bookPage": 25,
+      "bookPageEnd": null,
+      "printingPdfSpread": 31,
+      "side": "right",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "05-18",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "05-19",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "05-20",
+      "bookPage": 76,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "left",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "05-21",
+      "bookPage": 40,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "left",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "05-22",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "05-23",
+      "bookPage": 30,
+      "bookPageEnd": null,
+      "printingPdfSpread": 36,
+      "side": "left",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "05-24",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "05-26",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "05-27",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "05-28",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "05-29",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "05-30",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "05-31",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "06-01",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "06-02",
+      "bookPage": 2,
+      "bookPageEnd": null,
+      "printingPdfSpread": 8,
+      "side": "left",
+      "previousScreenPdfPage": 7
+    },
+    {
+      "id": "06-03",
+      "bookPage": 30,
+      "bookPageEnd": null,
+      "printingPdfSpread": 36,
+      "side": "left",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "06-04",
+      "bookPage": 11,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "right",
+      "previousScreenPdfPage": 12
+    },
+    {
+      "id": "06-05",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "06-06",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "06-07",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 51
+    },
+    {
+      "id": "06-09",
+      "bookPage": 68,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "left",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "06-10",
+      "bookPage": 33,
+      "bookPageEnd": null,
+      "printingPdfSpread": 39,
+      "side": "right",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "06-11",
+      "bookPage": 68,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "left",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "06-12",
+      "bookPage": 38,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "left",
+      "previousScreenPdfPage": 28
+    },
+    {
+      "id": "06-13",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "06-14",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "06-15",
+      "bookPage": 25,
+      "bookPageEnd": null,
+      "printingPdfSpread": 31,
+      "side": "right",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "06-16",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "06-17",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "06-18",
+      "bookPage": 30,
+      "bookPageEnd": null,
+      "printingPdfSpread": 36,
+      "side": "left",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "06-19",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "06-20",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "06-21",
+      "bookPage": 21,
+      "bookPageEnd": null,
+      "printingPdfSpread": 27,
+      "side": "right",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "06-22",
+      "bookPage": 67,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "right",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "06-23",
+      "bookPage": 15,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "right",
+      "previousScreenPdfPage": 14
+    },
+    {
+      "id": "06-24",
+      "bookPage": 54,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "left",
+      "previousScreenPdfPage": 39
+    },
+    {
+      "id": "06-25",
+      "bookPage": 19,
+      "bookPageEnd": null,
+      "printingPdfSpread": 25,
+      "side": "right",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "06-26",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "06-27",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "06-28",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 31
+    },
+    {
+      "id": "06-29",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "06-30",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "07-02",
+      "bookPage": 65,
+      "bookPageEnd": null,
+      "printingPdfSpread": 18,
+      "side": "right",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "07-03",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "07-04",
+      "bookPage": 67,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "right",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "07-05",
+      "bookPage": 33,
+      "bookPageEnd": null,
+      "printingPdfSpread": 39,
+      "side": "right",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "07-06",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "07-07",
+      "bookPage": 38,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "left",
+      "previousScreenPdfPage": 28
+    },
+    {
+      "id": "07-09",
+      "bookPage": 66,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "left",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "07-11",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "07-12",
+      "bookPage": 19,
+      "bookPageEnd": null,
+      "printingPdfSpread": 25,
+      "side": "right",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "07-13",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "07-14",
+      "bookPage": 16,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "left",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "07-15",
+      "bookPage": 28,
+      "bookPageEnd": null,
+      "printingPdfSpread": 34,
+      "side": "left",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "07-17",
+      "bookPage": 14,
+      "bookPageEnd": null,
+      "printingPdfSpread": 20,
+      "side": "left",
+      "previousScreenPdfPage": 13
+    },
+    {
+      "id": "07-18",
+      "bookPage": 9,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "right",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "07-19",
+      "bookPage": 51,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "right",
+      "previousScreenPdfPage": 36
+    },
+    {
+      "id": "07-20",
+      "bookPage": 15,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "right",
+      "previousScreenPdfPage": 14
+    },
+    {
+      "id": "07-21",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "07-22",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "07-23",
+      "bookPage": 69,
+      "bookPageEnd": null,
+      "printingPdfSpread": 14,
+      "side": "right",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "07-24",
+      "bookPage": 24,
+      "bookPageEnd": null,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "07-25",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "07-26",
+      "bookPage": 17,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "right",
+      "previousScreenPdfPage": 15
+    },
+    {
+      "id": "07-27",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "07-28",
+      "bookPage": 24,
+      "bookPageEnd": null,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "07-29",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "07-30",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "07-31",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "08-01",
+      "bookPage": 4,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "left",
+      "previousScreenPdfPage": 8
+    },
+    {
+      "id": "08-02",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "08-03",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "08-04",
+      "bookPage": 24,
+      "bookPageEnd": 25,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "08-05",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "08-06",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "08-07",
+      "bookPage": 59,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "right",
+      "previousScreenPdfPage": 41
+    },
+    {
+      "id": "08-08",
+      "bookPage": 72,
+      "bookPageEnd": null,
+      "printingPdfSpread": 11,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "08-09",
+      "bookPage": 35,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "right",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "08-10",
+      "bookPage": 33,
+      "bookPageEnd": null,
+      "printingPdfSpread": 39,
+      "side": "right",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "08-11",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "08-13",
+      "bookPage": 77,
+      "bookPageEnd": null,
+      "printingPdfSpread": 6,
+      "side": "right",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "08-14",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "08-15",
+      "bookPage": 21,
+      "bookPageEnd": null,
+      "printingPdfSpread": 27,
+      "side": "right",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "08-16",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "08-17",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "08-18",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "08-19",
+      "bookPage": 40,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "left",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "08-20",
+      "bookPage": 76,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "left",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "08-22",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 31
+    },
+    {
+      "id": "08-23",
+      "bookPage": 67,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "right",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "08-24",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "08-25",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "08-26",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "08-27",
+      "bookPage": 10,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "left",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "08-28",
+      "bookPage": 24,
+      "bookPageEnd": null,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "08-29",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "08-30",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "08-31",
+      "bookPage": 78,
+      "bookPageEnd": 79,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "09-01",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "09-02",
+      "bookPage": 63,
+      "bookPageEnd": null,
+      "printingPdfSpread": 20,
+      "side": "right",
+      "previousScreenPdfPage": 44
+    },
+    {
+      "id": "09-03",
+      "bookPage": 54,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "left",
+      "previousScreenPdfPage": 39
+    },
+    {
+      "id": "09-04",
+      "bookPage": 30,
+      "bookPageEnd": null,
+      "printingPdfSpread": 36,
+      "side": "left",
+      "previousScreenPdfPage": 23
+    },
+    {
+      "id": "09-05",
+      "bookPage": 11,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "right",
+      "previousScreenPdfPage": 12
+    },
+    {
+      "id": "09-06",
+      "bookPage": 5,
+      "bookPageEnd": null,
+      "printingPdfSpread": 11,
+      "side": "right",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "09-07",
+      "bookPage": 7,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "right",
+      "previousScreenPdfPage": 10
+    },
+    {
+      "id": "09-08",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "09-09",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "09-10",
+      "bookPage": 68,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "left",
+      "previousScreenPdfPage": 47
+    },
+    {
+      "id": "09-11",
+      "bookPage": 75,
+      "bookPageEnd": null,
+      "printingPdfSpread": 8,
+      "side": "right",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "09-13",
+      "bookPage": 9,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "right",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "09-14",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "09-15",
+      "bookPage": 59,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "right",
+      "previousScreenPdfPage": 41
+    },
+    {
+      "id": "09-16",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "09-17",
+      "bookPage": 24,
+      "bookPageEnd": null,
+      "printingPdfSpread": 30,
+      "side": "left",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "09-18",
+      "bookPage": 41,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "right",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "09-21",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "09-22",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "09-23",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 10
+    },
+    {
+      "id": "09-24",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "09-25",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "09-26",
+      "bookPage": 28,
+      "bookPageEnd": null,
+      "printingPdfSpread": 34,
+      "side": "left",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "09-27",
+      "bookPage": 59,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "right",
+      "previousScreenPdfPage": 41
+    },
+    {
+      "id": "09-28",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "09-29",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "09-30",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "10-01",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "10-02",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "10-03",
+      "bookPage": 78,
+      "bookPageEnd": null,
+      "printingPdfSpread": 5,
+      "side": "left",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "10-04",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "10-05",
+      "bookPage": 28,
+      "bookPageEnd": null,
+      "printingPdfSpread": 34,
+      "side": "left",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "10-06",
+      "bookPage": 29,
+      "bookPageEnd": null,
+      "printingPdfSpread": 35,
+      "side": "right",
+      "previousScreenPdfPage": 22
+    },
+    {
+      "id": "10-07",
+      "bookPage": 51,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "right",
+      "previousScreenPdfPage": 36
+    },
+    {
+      "id": "10-08",
+      "bookPage": 57,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "right",
+      "previousScreenPdfPage": 40
+    },
+    {
+      "id": "10-09",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "10-10",
+      "bookPage": 67,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "right",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "10-11",
+      "bookPage": 39,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "right",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "10-12",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "10-13",
+      "bookPage": 77,
+      "bookPageEnd": null,
+      "printingPdfSpread": 6,
+      "side": "right",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "10-15",
+      "bookPage": 1,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "right",
+      "previousScreenPdfPage": 6
+    },
+    {
+      "id": "10-16",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "10-17",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "10-18",
+      "bookPage": 65,
+      "bookPageEnd": null,
+      "printingPdfSpread": 18,
+      "side": "right",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "10-19",
+      "bookPage": 66,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "left",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "10-20",
+      "bookPage": 33,
+      "bookPageEnd": null,
+      "printingPdfSpread": 39,
+      "side": "right",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "10-22",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "10-23",
+      "bookPage": 32,
+      "bookPageEnd": null,
+      "printingPdfSpread": 38,
+      "side": "left",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "10-24",
+      "bookPage": 67,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "right",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "10-25",
+      "bookPage": 54,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "left",
+      "previousScreenPdfPage": 39
+    },
+    {
+      "id": "10-27",
+      "bookPage": 21,
+      "bookPageEnd": null,
+      "printingPdfSpread": 27,
+      "side": "right",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "10-28",
+      "bookPage": 39,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "right",
+      "previousScreenPdfPage": 29
+    },
+    {
+      "id": "10-29",
+      "bookPage": 69,
+      "bookPageEnd": null,
+      "printingPdfSpread": 14,
+      "side": "right",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "10-30",
+      "bookPage": 71,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "right",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "10-31",
+      "bookPage": 73,
+      "bookPageEnd": null,
+      "printingPdfSpread": 10,
+      "side": "right",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "11-01",
+      "bookPage": 38,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "left",
+      "previousScreenPdfPage": 28
+    },
+    {
+      "id": "11-02",
+      "bookPage": 40,
+      "bookPageEnd": null,
+      "printingPdfSpread": 43,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "11-03",
+      "bookPage": 66,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "left",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "11-04",
+      "bookPage": 77,
+      "bookPageEnd": null,
+      "printingPdfSpread": 6,
+      "side": "right",
+      "previousScreenPdfPage": 53
+    },
+    {
+      "id": "11-05",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "11-06",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "11-08",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "11-09",
+      "bookPage": 68,
+      "bookPageEnd": null,
+      "printingPdfSpread": 15,
+      "side": "left",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "11-10",
+      "bookPage": 10,
+      "bookPageEnd": null,
+      "printingPdfSpread": 16,
+      "side": "left",
+      "previousScreenPdfPage": 11
+    },
+    {
+      "id": "11-11",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "11-12",
+      "bookPage": 72,
+      "bookPageEnd": 73,
+      "printingPdfSpread": 11,
+      "side": "left",
+      "previousScreenPdfPage": 50
+    },
+    {
+      "id": "11-13",
+      "bookPage": 23,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "right",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "11-14",
+      "bookPage": 38,
+      "bookPageEnd": null,
+      "printingPdfSpread": 44,
+      "side": "left",
+      "previousScreenPdfPage": 28
+    },
+    {
+      "id": "11-15",
+      "bookPage": 19,
+      "bookPageEnd": 20,
+      "printingPdfSpread": 25,
+      "side": "right",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "11-16",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "11-17",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "11-18",
+      "bookPage": 31,
+      "bookPageEnd": null,
+      "printingPdfSpread": 37,
+      "side": "right",
+      "previousScreenPdfPage": 24
+    },
+    {
+      "id": "11-19",
+      "bookPage": 65,
+      "bookPageEnd": null,
+      "printingPdfSpread": 18,
+      "side": "right",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "11-20",
+      "bookPage": 66,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "left",
+      "previousScreenPdfPage": 46
+    },
+    {
+      "id": "11-21",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "11-22",
+      "bookPage": 63,
+      "bookPageEnd": null,
+      "printingPdfSpread": 20,
+      "side": "right",
+      "previousScreenPdfPage": 44
+    },
+    {
+      "id": "11-23",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "11-24",
+      "bookPage": 76,
+      "bookPageEnd": null,
+      "printingPdfSpread": 7,
+      "side": "left",
+      "previousScreenPdfPage": 52
+    },
+    {
+      "id": "11-25",
+      "bookPage": 34,
+      "bookPageEnd": null,
+      "printingPdfSpread": 40,
+      "side": "left",
+      "previousScreenPdfPage": 26
+    },
+    {
+      "id": "11-27",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "11-28",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "11-29",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "11-30",
+      "bookPage": 62,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "left",
+      "previousScreenPdfPage": 43
+    },
+    {
+      "id": "12-01",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "12-02",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "12-03",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "12-04",
+      "bookPage": 33,
+      "bookPageEnd": null,
+      "printingPdfSpread": 39,
+      "side": "right",
+      "previousScreenPdfPage": 25
+    },
+    {
+      "id": "12-05",
+      "bookPage": 6,
+      "bookPageEnd": null,
+      "printingPdfSpread": 12,
+      "side": "left",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "12-06",
+      "bookPage": 60,
+      "bookPageEnd": null,
+      "printingPdfSpread": 23,
+      "side": "left",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "12-07",
+      "bookPage": 23,
+      "bookPageEnd": null,
+      "printingPdfSpread": 29,
+      "side": "right",
+      "previousScreenPdfPage": 19
+    },
+    {
+      "id": "12-08",
+      "bookPage": 26,
+      "bookPageEnd": null,
+      "printingPdfSpread": 32,
+      "side": "left",
+      "previousScreenPdfPage": 20
+    },
+    {
+      "id": "12-09",
+      "bookPage": 79,
+      "bookPageEnd": null,
+      "printingPdfSpread": 4,
+      "side": "right",
+      "previousScreenPdfPage": 54
+    },
+    {
+      "id": "12-11",
+      "bookPage": 22,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "left",
+      "previousScreenPdfPage": 18
+    },
+    {
+      "id": "12-12",
+      "bookPage": 11,
+      "bookPageEnd": null,
+      "printingPdfSpread": 17,
+      "side": "right",
+      "previousScreenPdfPage": 12
+    },
+    {
+      "id": "12-13",
+      "bookPage": 5,
+      "bookPageEnd": null,
+      "printingPdfSpread": 11,
+      "side": "right",
+      "previousScreenPdfPage": 9
+    },
+    {
+      "id": "12-14",
+      "bookPage": 15,
+      "bookPageEnd": null,
+      "printingPdfSpread": 21,
+      "side": "right",
+      "previousScreenPdfPage": 14
+    },
+    {
+      "id": "12-15",
+      "bookPage": 36,
+      "bookPageEnd": null,
+      "printingPdfSpread": 42,
+      "side": "left",
+      "previousScreenPdfPage": 27
+    },
+    {
+      "id": "12-16",
+      "bookPage": 61,
+      "bookPageEnd": null,
+      "printingPdfSpread": 22,
+      "side": "right",
+      "previousScreenPdfPage": 42
+    },
+    {
+      "id": "12-17",
+      "bookPage": "xiv",
+      "bookPageEnd": "xv",
+      "printingPdfSpread": 5,
+      "side": "right",
+      "previousScreenPdfPage": 5
+    },
+    {
+      "id": "12-18",
+      "bookPage": 49,
+      "bookPageEnd": null,
+      "printingPdfSpread": 34,
+      "side": "right",
+      "previousScreenPdfPage": 35
+    },
+    {
+      "id": "12-19",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "12-20",
+      "bookPage": 72,
+      "bookPageEnd": null,
+      "printingPdfSpread": 11,
+      "side": "left",
+      "previousScreenPdfPage": 49
+    },
+    {
+      "id": "12-21",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 30
+    },
+    {
+      "id": "12-22",
+      "bookPage": 65,
+      "bookPageEnd": null,
+      "printingPdfSpread": 18,
+      "side": "right",
+      "previousScreenPdfPage": 45
+    },
+    {
+      "id": "12-23",
+      "bookPage": 70,
+      "bookPageEnd": null,
+      "printingPdfSpread": 13,
+      "side": "left",
+      "previousScreenPdfPage": 48
+    },
+    {
+      "id": "12-24",
+      "bookPage": 49,
+      "bookPageEnd": null,
+      "printingPdfSpread": 34,
+      "side": "right",
+      "previousScreenPdfPage": 35
+    },
+    {
+      "id": "12-25",
+      "bookPage": 55,
+      "bookPageEnd": null,
+      "printingPdfSpread": 28,
+      "side": "right",
+      "previousScreenPdfPage": 39
+    },
+    {
+      "id": "12-26",
+      "bookPage": 18,
+      "bookPageEnd": null,
+      "printingPdfSpread": 24,
+      "side": "left",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "12-27",
+      "bookPage": 19,
+      "bookPageEnd": null,
+      "printingPdfSpread": 25,
+      "side": "right",
+      "previousScreenPdfPage": 16
+    },
+    {
+      "id": "12-28",
+      "bookPage": 20,
+      "bookPageEnd": null,
+      "printingPdfSpread": 26,
+      "side": "left",
+      "previousScreenPdfPage": 17
+    },
+    {
+      "id": "12-29",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "12-30",
+      "bookPage": 27,
+      "bookPageEnd": null,
+      "printingPdfSpread": 33,
+      "side": "right",
+      "previousScreenPdfPage": 21
+    },
+    {
+      "id": "12-31",
+      "bookPage": 42,
+      "bookPageEnd": null,
+      "printingPdfSpread": 41,
+      "side": "left",
+      "previousScreenPdfPage": 31
+    }
+  ]
+}
