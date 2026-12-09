@@ -1,6 +1,6 @@
 {
   "timezone": "Eastern Time (ET)",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "meetings": [
     {
       "day": "Sunday",
@@ -1964,8 +1964,30 @@
       "locationFilter": "Online",
       "timezoneIana": "America/New_York",
       "qr": "meetings/qr/meeting-017.png"
+    },
+    {
+      "id": "ar4na-business-first-sunday",
+      "day": "Sunday",
+      "start": "14:00",
+      "end": "",
+      "name": "AR4NA Business Meeting",
+      "city": "",
+      "region": "",
+      "country": "",
+      "venue": "",
+      "address": "",
+      "mode": "Virtual",
+      "format": "Service / Business Meeting",
+      "zoomId": "838 5467 5083",
+      "passcode": "",
+      "joinUrl": "https://us06web.zoom.us/j/83854675083?pwd=hzt5FT9XoUqNKIDVWdgRvdQyzgGiTq.1",
+      "details": "Autonomous Region for Narcotics Anonymous. Meets the first Sunday of every month at 2:00 PM Eastern. AR4NA is a service structure for NA groups, supporting group autonomy, affordable literature access, and cooperation in carrying the message. All interested NA members and groups are welcome to participate.",
+      "locationFilter": "Online",
+      "timezoneIana": "America/New_York",
+      "recurrence": "first-sunday-monthly",
+      "startDate": "2027-01-03",
+      "shareNote": "Autonomous Region for Narcotics Anonymous. All interested NA members and groups are welcome to participate."
     }
   ],
   "timezoneIana": "America/New_York"
 }
-
