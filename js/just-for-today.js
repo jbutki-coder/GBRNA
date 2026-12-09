@@ -5,7 +5,7 @@ let currentId = null;
 
 const DATA_URL = "/data/just-for-today.json";
 const JFT_PDF_URL = "/downloads/Just-For-Today.pdf";
-const BABY_BLUE_PDF_URL = "/literature/baby-blue-third-edition-revised-screen-reading.pdf";
+const BABY_BLUE_PDF_URL = "/literature/basic-text-third-edition-revised.pdf";
 
 const monthNames = [
   "", "January", "February", "March", "April", "May", "June",
@@ -102,6 +102,9 @@ function renderBabyBlueReference(reading) {
       ? "From other NA literature"
       : "No Baby Blue reference yet";
   const note = babyBlueHelp(reading);
+  const printingLocation = status === "matched" && reading.babyBluePdfPage && reading.babyBluePdfSide
+    ? `<p>For-printing copy: PDF spread ${escapeHtml(reading.babyBluePdfPage)}, ${escapeHtml(reading.babyBluePdfSide)} side. Use the book page number printed on that panel.</p>`
+    : "";
   const locationLine = reading.babyBlueLocation
     ? `<p><strong>Location:</strong> ${escapeHtml(reading.babyBlueLocation)}</p>`
     : "";
@@ -115,6 +118,7 @@ function renderBabyBlueReference(reading) {
         <span>Baby Blue Basic Text</span>
         <strong>${escapeHtml(citation)}</strong>
         ${locationLine}
+        ${printingLocation}
         ${wording}
         ${reading.babyBlueStatus === "matched" && reading.babyBluePrintedPageVerified ? `<p><a href="/baby-blue-study/?reading=${encodeURIComponent(reading.id)}#page-${reading.babyBluePage === null ? 'gratitude' : encodeURIComponent(reading.babyBluePage)}">Baby Blue Source</a></p>` : ""}
         ${note ? `<p>${escapeHtml(note)}</p>` : ""}
@@ -163,7 +167,7 @@ function renderReadingCard(reading) {
       ${renderHistoryNote(reading)}
       <div class="jft-card-actions">
         <a href="${escapeHtml(readerUrl(JFT_PDF_URL, "Just For Today", reading.pdfPage))}">Open JFT PDF Page</a>
-        <a class="secondary" href="${escapeHtml(readerUrl(BABY_BLUE_PDF_URL, "Baby Blue Basic Text", reading.babyBluePdfPage))}">${escapeHtml(babyBlueActionLabel)}</a>
+        <a class="secondary" href="${escapeHtml(readerUrl(BABY_BLUE_PDF_URL, "Baby Blue Basic Text (for printing)", reading.babyBluePdfPage))}">${escapeHtml(babyBlueActionLabel)}</a>
         <a class="secondary" href="/downloads/Just-For-Today.pdf" download>Download JFT PDF</a>
       </div>
     </article>

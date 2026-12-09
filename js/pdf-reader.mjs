@@ -21,7 +21,10 @@
 
   function scanRotation(pageNumber) {
     const source = resolvedSource();
-    if (!source || source.origin !== window.location.origin || !source.pathname.startsWith('/asis-ips/pdfs/')) return 0;
+    if (!source || source.origin !== window.location.origin) return 0;
+    // The Baby Blue printer file alternates panel orientation on each sheet.
+    if (source.pathname === '/literature/basic-text-third-edition-revised.pdf') return pageNumber % 2 ? 90 : 270;
+    if (!source.pathname.startsWith('/asis-ips/pdfs/')) return 0;
     return scanRotations[source.pathname.split('/').pop()]?.[pageNumber - 1] || 0;
   }
 
