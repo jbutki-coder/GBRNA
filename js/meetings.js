@@ -135,6 +135,21 @@
     }).format(date);
   }
 
+  function monthlyMeetingDate(meeting, sourceTimeZone, now) {
+    const localNow = partsInZone(now, sourceTimeZone);
+    const { hour, minute } = parseClock(meeting.start);
+    for (let offset = 0; offset < 24; offset += 1) {
+      const first = new Date(Date.UTC(localNow.year, localNow.month - 1 + offset, 1, 12));
+      const day = 1 + (7 + DAY_INDEX[meeting.day] - first.getUTCDay()) % 7;
+      const date = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth(), day, 12));
+      const dateId = date.toISOString().slice(0, 10);
+      if (meeting.startDate && dateId < meeting.startDate) continue;
+      const instant = zonedWallTimeToUtc(date.getUTCFullYear(), date.getUTCMonth() + 1, day, hour, minute, sourceTimeZone);
+      if (instant.getTime() >= now.getTime()) return date;
+    }
+    return null;
+  }
+
   function localizeMeeting(meeting, sourceTimeZone, localTimeZone, weekAnchor, now = new Date()) {
     if (meeting.timezoneUnknown) {
       const startClock = parseClock(meeting.start);
@@ -151,9 +166,12 @@
     }
 
     const sourceDayIndex = DAY_INDEX[meeting.day] ?? 0;
-    const sourceDate = meeting.eventDate
+    const sourceDate = meeting.recurrence === "first-sunday-monthly"
+      ? monthlyMeetingDate(meeting, sourceTimeZone, now)
+      : meeting.eventDate
       ? new Date(`${meeting.eventDate}T12:00:00Z`)
       : new Date(weekAnchor.getTime() + sourceDayIndex * 86400000);
+    if (!sourceDate) return null;
     const sourceYear = sourceDate.getUTCFullYear();
     const sourceMonth = sourceDate.getUTCMonth() + 1;
     const sourceDay = sourceDate.getUTCDate();
@@ -303,6 +321,7 @@
 
     const firstLine = `${meeting.localDay} ${time} ${meeting.name}`.trim();
     const lines = [firstLine];
+    if (meeting.recurrence === "first-sunday-monthly") lines.push("Meets the first Sunday of every month.");
     if (meeting.localDate) lines.push(`Next meeting: ${meeting.localDate} (${browserTimeZone()})`);
     if (meeting.sourceTimeText) lines.push(`Group time: ${meeting.sourceTimeText}`);
     const regionalTimes = meetingShareTimes(meeting);
@@ -409,7 +428,7 @@
       <details class="meeting-row">
         <summary class="meeting-summary">
           <span class="meeting-summary-time">${esc(meeting.localStart)}${meeting.localEnd ? `<small>– ${esc(meeting.localEnd)}</small>` : ""}</span>
-          <span class="meeting-summary-name">${esc(meeting.name)}${meeting.eventDate ? `<small> · ${esc(meeting.localDate)}</small>` : ""}</span>
+          <span class="meeting-summary-name">${esc(meeting.name)}${meeting.recurrence ? `<small> · First Sunday monthly · ${esc(meeting.localDate)}</small>` : meeting.eventDate ? `<small> · ${esc(meeting.localDate)}</small>` : ""}</span>
           <span class="meeting-summary-mode">${esc(meeting.mode)}</span>
           <span class="meeting-summary-cue" aria-hidden="true">MORE +</span>
         </summary>
