@@ -1,6 +1,6 @@
 {
   "timezone": "Eastern Time (ET)",
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "meetings": [
     {
       "day": "Sunday",
@@ -1945,27 +1945,6 @@
       "qr": ""
     },
     {
-      "day": "Sunday",
-      "start": "10:30",
-      "end": "",
-      "name": "Grey Area - Second Edition Study",
-      "city": "",
-      "region": "",
-      "country": "",
-      "venue": "",
-      "address": "",
-      "mode": "Virtual",
-      "format": "Literature Study",
-      "zoomId": "872 6843 7641",
-      "passcode": "1953",
-      "joinUrl": "https://us06web.zoom.us/j/87268437641?pwd=n573F6qbqxcD5dh0mtPaqvgvozvnbb.1",
-      "details": "Second Edition Basic Text study on Zoom. Uses the same Zoom meeting link, meeting ID, and password as Monday’s Grey Area Historical Literature Study.",
-      "id": "grey-area-second-edition-sunday",
-      "locationFilter": "Online",
-      "timezoneIana": "America/New_York",
-      "qr": "meetings/qr/meeting-017.png"
-    },
-    {
       "id": "ar4na-business-first-sunday",
       "day": "Sunday",
       "start": "14:00",
@@ -1991,3 +1970,4 @@
   ],
   "timezoneIana": "America/New_York"
 }
+
