@@ -428,7 +428,7 @@
       <details class="meeting-row">
         <summary class="meeting-summary">
           <span class="meeting-summary-time">${esc(meeting.localStart)}${meeting.localEnd ? `<small>– ${esc(meeting.localEnd)}</small>` : ""}</span>
-          <span class="meeting-summary-name">${esc(meeting.name)}${meeting.recurrence ? `<small> · First Sunday monthly · ${esc(meeting.localDate)}</small>` : meeting.eventDate ? `<small> · ${esc(meeting.localDate)}</small>` : ""}</span>
+          <span class="meeting-summary-name">${esc(meeting.name)}${meeting.recurrence ? `<small> · First Sunday monthly · ${esc(meeting.localDate)}</small>` : `<small> · ${esc(meeting.localDate || "Weekly")}</small>`}</span>
           <span class="meeting-summary-mode">${esc(meeting.mode)}</span>
           <span class="meeting-summary-cue" aria-hidden="true">MORE +</span>
         </summary>
@@ -540,8 +540,22 @@
         });
 
       els.count.textContent = `${filtered.length} meeting${filtered.length === 1 ? "" : "s"}`;
+      const weekly = filtered.filter((meeting) => !meeting.eventDate && !meeting.recurrence);
+      const dated = filtered.filter((meeting) => meeting.eventDate || meeting.recurrence)
+        .sort((a, b) => a.startInstant - b.startInstant);
+      const dateGroups = new Map();
+      for (const meeting of dated) {
+        const label = new Intl.DateTimeFormat(undefined, {
+          timeZone: localTimeZone, weekday: "long", month: "long", day: "numeric", year: "numeric"
+        }).format(new Date(meeting.startInstant));
+        if (!dateGroups.has(label)) dateGroups.set(label, []);
+        dateGroups.get(label).push(meeting);
+      }
       els.results.innerHTML = filtered.length
-        ? filtered.map(renderMeeting).join("")
+        ? (weekly.length ? `<h4>Weekly ${selectedDay === "All Days" ? "" : esc(selectedDay) + " "}meetings</h4>` +
+            weekly.map(renderMeeting).join("") : "") +
+          (dated.length ? '<h4>Upcoming dated meetings</h4><p>These meetings take place on the calendar dates shown below.</p>' +
+            [...dateGroups].map(([label, entries]) => `<section aria-label="${esc(label)}"><h5 style="font-size:1.1rem;margin:1rem 0 .5rem">${esc(label)}</h5>${entries.map(renderMeeting).join("")}</section>`).join("") : "")
         : '<div class="meeting-empty">No virtual or hybrid meetings match those filters.</div>';
     }
 
@@ -601,4 +615,5 @@
     initializeMeetingSchedules();
   }
 })();
+
 
