@@ -182,3 +182,21 @@ body .site-footer a {color:#c3e5f7;}
 }
 @media print {.global-tabs-bar::after {display:none !important;}}
 
+/* Match controls that have their own page-level styles. */
+@media screen {
+body .gbrna-translation-bar {background:#10283a;color:#edf7fd;border-bottom-color:#6d96ad;}
+body .gbrna-translation-label {color:#edf7fd;}
+body .gbrna-translation-select {background:#f5fbff;color:#183c55;border-color:#84acc3;}
+body .gbrna-translation-status {color:#d0e6f2;}
+body .home-section-nav {background:#1b3c52;border-color:#779fb7;box-shadow:0 4px 14px rgba(20,46,67,.14);}
+body .home-section-nav a {background:#e6f2f9;border-color:#8caec3;color:#23475e;}
+body .home-section-nav a:hover,body .home-section-nav a:focus-visible {background:#c5e0ef;color:#102c40;outline-color:#417b9c;}
+body #today.toolbar button {background:#214b66;border-color:#729bb3;color:#f5fbff;box-shadow:0 3px 0 rgba(20,46,67,.2);}
+body #today.toolbar #todayBtn {background:#cde6f3;border-color:#6e9bb6;color:#173b53;}
+body #today.toolbar button:hover,body #today.toolbar button:focus-visible {background:#326f91;border-color:#3b7a9b;color:#fff;}
+body .literature-disclaimer {background:#f2f8fc;border-color:#9ab8cb;}
+body .literature-disclaimer summary {background:#e0eef7;color:#203e54;}
+body .literature-disclaimer summary:hover,body .literature-disclaimer summary:focus-visible {background:#cce3f0;outline:2px solid #417b9c;outline-offset:-3px;}
+body .literature-disclaimer-body {color:#203e54;}
+}
+
