@@ -110,6 +110,19 @@
       "category": "drafts"
     },
     {
+      "id": "hip-pocket-program",
+      "title": "Hip Pocket Program",
+      "subtitle": "The Buff Book with 52 Questions about the Twelve Steps and Twelve Traditions",
+      "category": "steps",
+      "cover": "images/literature/hip-pocket-program.png",
+      "pdf": "/literature/library/hip-pocket-program.pdf",
+      "note": "2016 G.B.S.A-L.C. compilation of historical NA material, with Step and Tradition study questions and space for written answers.",
+      "pages": 49,
+      "bytes": 490469,
+      "sha256": "5cc90b14dbbf9038c1e995778df501f6c8c3f99abdabb1c32d7d96cfc7716bd6",
+      "sourceName": "Hip Pocket Program.pdf"
+    },
+    {
       "id": "vito-step-guide",
       "title": "Vito's Step Guide",
       "subtitle": "Original Step Guides - sponsor/sponsee worksheets",
@@ -1008,3 +1021,4 @@
     }
   ]
 }
+
